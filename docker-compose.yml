@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  dev:
+    build: .
+    container_name: ubuntu-bash-dev
+    tty: true
+    stdin_open: true
+
+    volumes:
+      - ./workspace:/workspace
+
+    working_dir: /workspace
+
+    user: "test_user01:test_user01"
